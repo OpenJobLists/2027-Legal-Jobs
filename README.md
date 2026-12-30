@@ -1,7 +1,7 @@
 # 2027 US Legal, Counsel & Compliance Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/107%20US%20Jobs-2563EB?style=for-the-badge" alt="107 US Jobs">
+  <img src="https://img.shields.io/badge/110%20US%20Jobs-2563EB?style=for-the-badge" alt="110 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Legal-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-Legal-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,14 +11,14 @@
   </a>
 </p>
 
-Daily updated list of US Legal, Corporate Counsel, Paralegal, Privacy, and Regulatory Compliance openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Legal, Corporate Counsel, Paralegal, Privacy, and Regulatory Compliance openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (107 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
-- [Internships](INTERNSHIPS.md) (2 active)
+- [All US Openings](README.md) (110 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
+- [Internships](INTERNSHIPS.md) (3 active)
 - [New Grad & Entry-Level](NEW_GRAD.md) (0 active)
-- [Remote (US)](REMOTE.md) (24 active)
+- [Remote (US)](REMOTE.md) (25 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -49,9 +49,9 @@ Daily updated list of US Legal, Corporate Counsel, Paralegal, Privacy, and Regul
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Counsel, AI Safety & Cyber Incident Response | San Francisco, CA +1 | $252k–$280k | <a href="https://jobs.ashbyhq.com/openai/48bd347f-c799-48ac-aa5b-1b0dfbff90f7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
 | <a href="https://plaid.com"><strong>Plaid</strong></a> | Commercial Counsel | San Francisco, CA +2 | $188k–$225k | <a href="https://jobs.ashbyhq.com/plaid/7c712529-b9dd-4208-8030-46d7cac383a6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 56d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Senior Counsel, Trademark | San Francisco, CA | $330k–$366k | <a href="https://jobs.ashbyhq.com/openai/e74c8ec3-3317-4fea-bb66-703dc2d55a51/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
-| <a href="https://openai.com"><strong>OpenAI</strong></a> | Lead Counsel, Commercial (Energy - Infrastructure) | San Francisco, CA +1 (Remote) | $330k–$423k | <a href="https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 60d |
 | <a href="https://www.perplexity.ai"><strong>Perplexity</strong></a> | IP Paralegal | San Francisco, CA +1 | $130k–$210k | <a href="https://jobs.ashbyhq.com/Perplexity/e03bf342-0407-45aa-b084-9aaf6939eea5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 60d |
-| <strong>Mistral.ai</strong> | Legal Counsel - US | Palo Alto, CA +1 | - | <a href="https://jobs.ashbyhq.com/mistral.ai/4b3a18d7-e12d-4517-8ba6-cae7fe692bc4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 67d |
+| <a href="https://openai.com"><strong>OpenAI</strong></a> | Lead Counsel, Commercial (Energy - Infrastructure) | San Francisco, CA +1 (Remote) | $330k–$423k | <a href="https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 61d |
+| <strong>Mistral.ai</strong> | Legal Counsel - US | Palo Alto, CA +1 | - | <a href="https://jobs.ashbyhq.com/mistral.ai/4b3a18d7-e12d-4517-8ba6-cae7fe692bc4/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 68d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Chief Compliance Officer, Ramp Advisory LLC | New York, NY +2 (Remote) | $170k–$300k | <a href="https://jobs.ashbyhq.com/ramp/abd1360f-bd9d-4649-ac02-9af2a437ff98/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
 | <a href="https://elevenlabs.io"><strong>ElevenLabs</strong></a> | Privacy Counsel | New York, NY | - | <a href="https://jobs.ashbyhq.com/ElevenLabs/f591a101-0ffe-44ba-8ff3-a913c86442b6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
 | <a href="https://modal.com"><strong>Modal</strong></a> | Legal Operations Lead | New York, NY | $160k–$210k | <a href="https://jobs.ashbyhq.com/modal/3ed4e7e4-1765-481b-a1aa-199d1d6d079c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
@@ -66,6 +66,7 @@ Daily updated list of US Legal, Corporate Counsel, Paralegal, Privacy, and Regul
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Assured</strong> | Contracts Specialist | United States (Remote) | $20–$25/hr | <a href="https://jobs.ashbyhq.com/assured-health/09810890-eb3c-464f-a4e1-616a12ca85fe/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 19d |
 | <strong>Cylake Inc</strong> | Global Logistics and Trade Compliance Manager | Sunnyvale, CA | - | <a href="https://jobs.ashbyhq.com/cylake-inc/7040a2d8-4846-49bd-941a-a3cd930c45fe/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Adaptivesecurity</strong> | Commercial Counsel | New York, NY | $180k–$220k | <a href="https://jobs.ashbyhq.com/adaptivesecurity/334e4524-e833-48ce-a591-374f2e2a13c7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Amplify</strong> | Assistant General Counsel, Corporate, Commercial & IP Transactions | Remote, New York +1 | $230k–$270k | <a href="https://jobs.ashbyhq.com/amplify/d03e9b05-cc5d-4f8e-9baf-9df6bb47a19a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
@@ -123,18 +124,19 @@ Daily updated list of US Legal, Corporate Counsel, Paralegal, Privacy, and Regul
 | <strong>Iambic Therapeutics</strong> | Corporate Counsel, Commercial | San Diego, CA | $152k–$200k | <a href="https://jobs.ashbyhq.com/iambic-therapeutics/537633e4-4b04-4376-b91a-6cdd020b4735/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
 | <strong>Iambic Therapeutics</strong> | Director, IP Counsel | San Diego, CA | $224k–$300k | <a href="https://jobs.ashbyhq.com/iambic-therapeutics/a3b2fcd5-f927-47eb-8808-2879310d1273/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
 | <strong>Base Power</strong> | Regulatory Compliance | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/14136fa7-efbc-4f51-9cb4-b05b12ddfa11/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 63d |
+| <strong>Stradaeducation</strong> | Strada Education Foundation Internship: Legal Intern | Indianapolis, IN +1 | $23/hr | <a href="https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 63d |
 | <strong>Inclined</strong> | Risk and Compliance Analyst | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/Inclined/4052d6e1-c169-47cf-87ba-d18e7f8188b8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Kastle</strong> | Compliance and Legal Counsel | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/Kastle/5780d4fe-30d1-4f20-a3de-0a84ad290d92/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Base Power</strong> | Associate General Counsel (Commercial) | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/0db31168-7cdd-4e42-86a5-d691de11e6c0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 67d |
 | <strong>Arq</strong> | BSA/AML Officer - US | New York, NY | - | <a href="https://jobs.ashbyhq.com/ARQ/fb3922f1-6dd9-45f1-8f20-8f1d9575edb0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
 | <strong>Lambda</strong> | Employment Counsel | San Francisco, CA +1 | $189k–$280k | <a href="https://jobs.ashbyhq.com/Lambda/30c2f635-0362-481a-b0e4-94f8cae98a2e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
 | <strong>Intrinsic</strong> | Legal Operations Manager | Mountain View, CA | - | <a href="https://boards.greenhouse.io/intrinsicrobotics/jobs/6226341004?gh_jid=6226341004"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
-| <strong>Marianaminerals</strong> | IP Counsel | San Francisco, CA | $130k–$185k | <a href="https://jobs.ashbyhq.com/marianaminerals/f51ebce6-d8a3-4006-8962-656c9701d233/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 75d |
 | <strong>Crusoe</strong> | Senior Contracts Specialist | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/Crusoe/7c184fd7-89fa-4e10-894b-6fbd783fe5f1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Crusoe</strong> | Senior Contracts Specialist | Denver, CO | - | <a href="https://jobs.ashbyhq.com/Crusoe/e5240559-3c02-4064-a1bc-2500d2aa2c07/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Handshake</strong> | Director, AI Product Counsel | San Francisco, CA | $266k–$333k | <a href="https://jobs.ashbyhq.com/handshake/0940746f-8856-449e-b629-0890daadbdd7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Harvey</strong> | M&A Counsel | New York, NY | $220k–$270k | <a href="https://jobs.ashbyhq.com/harvey/ae1111f2-f6ff-4923-a5ef-d3f2710b54d9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Marianaminerals</strong> | Commercial Counsel | San Francisco, CA | $130k–$185k | <a href="https://jobs.ashbyhq.com/marianaminerals/dca36b30-3513-4969-bb78-70025855b43c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
+| <strong>Marianaminerals</strong> | IP Counsel | San Francisco, CA | $130k–$185k | <a href="https://jobs.ashbyhq.com/marianaminerals/f51ebce6-d8a3-4006-8962-656c9701d233/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Centerfield</strong> | Sr. Medicare Compliance Manager | Remote, US | $75k–$95k | <a href="https://jobs.ashbyhq.com/centerfield/726de66a-a538-4efb-9df3-f0561ebe010d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 78d |
 | <strong>Abridge</strong> | Senior Corporate Counsel, Product | San Francisco, CA +1 | $188k–$255k | <a href="https://jobs.ashbyhq.com/Abridge/2f52cea3-24c3-4f61-960b-9f29b8169d7c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 82d |
 | <strong>Applied</strong> | Legal Counsel, Government and Defense | Washington | $200k–$280k | <a href="https://jobs.ashbyhq.com/applied/bdfa53c5-ff2e-4e79-886d-3c58c089b6c3/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
@@ -148,6 +150,7 @@ Daily updated list of US Legal, Corporate Counsel, Paralegal, Privacy, and Regul
 | <strong>Collective</strong> | Tax Compliance Specialist | United States (Remote) | $100k | <a href="https://jobs.ashbyhq.com/collective/7ebf80d7-955c-467d-9a8e-69ca255df24b/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 103d |
 | <strong>Cascademgt</strong> | Corporate and Securities Attorney | Kirkland, WA | - | <a href="https://jobs.lever.co/cascademgt/2bf06b0d-e5d4-43c5-bd6e-db96c6bba6bd"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 105d |
 | <strong>Parallel</strong> | Commercial Counsel, GTM | San Francisco, CA +1 | $180k–$250k | <a href="https://jobs.ashbyhq.com/parallel/485a039c-a176-4dfe-ba5f-475b63439651/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 106d |
+| <strong>Ankar</strong> | Patent Engineer (Life Sciences) | New York, NY | - | <a href="https://jobs.ashbyhq.com/ankar/54caf642-96c3-4d20-858a-6f7d2d2993c7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 110d |
 | <strong>Forus</strong> | Compliance Officer | New York, NY | $270k–$310k | <a href="https://jobs.ashbyhq.com/forus/2ac13594-2b63-4b62-a759-0536ebf0649c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 112d |
 | <strong>Forus</strong> | Legal Operations Manager | New York, NY | $160k–$200k | <a href="https://jobs.ashbyhq.com/forus/0f0df599-205a-428e-a872-6de163b75c79/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 112d |
 | <strong>Forus</strong> | Senior Counsel | New York, NY | $275k–$325k | <a href="https://jobs.ashbyhq.com/forus/f3cfc9c1-d5ca-485b-a96b-ca70d2a67320/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 112d |
