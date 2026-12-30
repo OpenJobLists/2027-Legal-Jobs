@@ -1,14 +1,14 @@
 # 2027 US Legal, Counsel & Compliance Jobs: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/24%20US%20Jobs-2563EB?style=for-the-badge" alt="24 US Jobs">
+  <img src="https://img.shields.io/badge/25%20US%20Jobs-2563EB?style=for-the-badge" alt="25 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Legal-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Legal-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Legal, Counsel & Compliance Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Legal, Counsel & Compliance Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Assured</strong> | Contracts Specialist | United States (Remote) | $20–$25/hr | <a href="https://jobs.ashbyhq.com/assured-health/09810890-eb3c-464f-a4e1-616a12ca85fe/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 19d |
 | <strong>Amplify</strong> | Assistant General Counsel, Corporate, Commercial & IP Transactions | Remote, New York +1 | $230k–$270k | <a href="https://jobs.ashbyhq.com/amplify/d03e9b05-cc5d-4f8e-9baf-9df6bb47a19a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Amplify</strong> | Assistant General Counsel, Privacy, Technology & AI | Remote, New York +2 | $230k–$270k | <a href="https://jobs.ashbyhq.com/amplify/33ff1943-27dd-44ae-b795-2dc3baae7cc8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Collective</strong> | Director, Product Counsel | United States (Remote) | $260k–$300k | <a href="https://jobs.ashbyhq.com/collective/9dea4a7f-9f94-4f19-b88a-2ce17306e1bf/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
@@ -34,7 +35,7 @@
 | <strong>Collective</strong> | Seasonal Corporate Compliance Specialist | United States (Remote) | $25/hr | <a href="https://jobs.ashbyhq.com/collective/64dbfdb8-8dbb-4074-a3b1-14f932dc9812/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
 | <strong>Atomic Invest</strong> | Assistant General Counsel | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/atomic-invest/9cd8b624-c35f-4dbc-a7df-ffb2e34c9279/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 55d |
 | <strong>Dailypay</strong> | Senior Counsel - Product | Remote, US | $163k–$250k | <a href="https://jobs.ashbyhq.com/dailypay/99916234-e80e-493b-98f9-86691c365056/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 57d |
-| <a href="https://openai.com"><strong>OpenAI</strong></a> | Lead Counsel, Commercial (Energy - Infrastructure) | San Francisco, CA +1 (Remote) | $330k–$423k | <a href="https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 60d |
+| <a href="https://openai.com"><strong>OpenAI</strong></a> | Lead Counsel, Commercial (Energy - Infrastructure) | San Francisco, CA +1 (Remote) | $330k–$423k | <a href="https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 61d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Chief Compliance Officer, Ramp Advisory LLC | New York, NY +2 (Remote) | $170k–$300k | <a href="https://jobs.ashbyhq.com/ramp/abd1360f-bd9d-4649-ac02-9af2a437ff98/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
 | <strong>Centerfield</strong> | Sr. Medicare Compliance Manager | Remote, US | $75k–$95k | <a href="https://jobs.ashbyhq.com/centerfield/726de66a-a538-4efb-9df3-f0561ebe010d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 78d |
 | <a href="https://elevenlabs.io"><strong>ElevenLabs</strong></a> | Commercial Counsel - US | United States +2 (Remote) | - | <a href="https://jobs.ashbyhq.com/ElevenLabs/8cf16203-4039-4bcb-828d-a3d3d6bab4a1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 89d |
