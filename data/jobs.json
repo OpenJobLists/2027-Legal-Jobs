@@ -1,8 +1,8 @@
 {
   "organization": "OpenJobLists",
   "repository": "2027-Legal-Jobs",
-  "updated_at": "2026-12-31T06:33:50Z",
-  "total_active": 113,
+  "updated_at": "2027-01-01T08:30:52Z",
+  "total_active": 112,
   "jobs": [
     {
       "company": "Better Mortgage",
@@ -2354,27 +2354,6 @@
       "source": "ashby",
       "first_seen": "2026-12-09",
       "posted_at": "2026-09-08",
-      "status": "active"
-    },
-    {
-      "company": "Biograph",
-      "title": "Director of Legal",
-      "category": "legal",
-      "specialty": "corporate-legal",
-      "onet_code": "23-1011.00",
-      "employment_type": "full-time",
-      "experience_level": "lead",
-      "country": "US",
-      "location": "New York, NY",
-      "remote": false,
-      "salary_min": 170000.0,
-      "salary_max": 230000.0,
-      "salary_text": "$170k–$230k",
-      "visa_sponsorship": null,
-      "apply_url": "https://jobs.ashbyhq.com/biograph/6d541b95-d432-48ff-b31a-94a865002ae2/application",
-      "source": "ashby",
-      "first_seen": "2026-12-31",
-      "posted_at": "2026-09-02",
       "status": "active"
     }
   ]
